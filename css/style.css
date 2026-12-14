@@ -1,0 +1,21 @@
+:root {
+  
+  /* colors */
+  --color-background: #fafafa;
+  --color-text: #252525;
+  --color-muted: #777777;
+  --color-link: #252525;
+
+  /* font */
+  --font-family: system-ui, sans-serif;
+  --font-size: 16px;
+  --font-size-small: 14px;
+  --font-size-large: 24px;
+
+  --line-height: 1.7;
+
+  /* layout */
+  --page-width: 720px;
+  --page-padding: 24px;
+
+}
