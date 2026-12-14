@@ -3,13 +3,11 @@
   /* colors */
   --color-background: #fafafa;
   --color-text: #252525;
-  --color-muted: #777777;
   --color-link: #252525;
 
   /* font */
   --font-family: system-ui, sans-serif;
   --font-size: clamp(1rem, 0.9rem + 0.25vw, 1.125rem);
-  --font-size-small: 0.875rem;
   --font-size-large: 1.5rem;
   --font-size-heading: clamp(1.75rem, 1.4rem + 1.5vw, 2.25rem);
   --line-height: 1.7;
@@ -20,9 +18,7 @@
   --page-padding-block: clamp(2rem, 4vw, 3rem);
 
   /* spacing */
-  --spacing-small: 0.5rem;
   --spacing-medium: 1rem;
-  --spacing-large: 2rem;
 }
 
 /* global */
@@ -32,12 +28,12 @@
 
 /* headings */
 h1, h2, h3 {
+  margin-block: 0 var(--spacing-medium);
   color: var(--color-text);
   line-height: 1.2;
 }
 
 h1 {
-  margin-bottom: var(--spacing-medium);
   font-size: var(--font-size-heading);
   font-weight: 600;
 }
@@ -56,7 +52,7 @@ h3 {
 body {
   width: 100%;
   max-width: var(--page-width);
-  margin-inline: auto;
+  margin: 0 auto;
 
   padding:
     var(--page-padding-block)
