@@ -19,3 +19,27 @@
   --page-padding: 24px;
 
 }
+
+/* header */
+header {
+  display: flex;
+  justift-content: space-between;
+  align-items: center;
+}
+
+/* title */
+h1 {
+  font-size: var(--font-size-large)
+  font-weight: 600;
+}
+
+/* text */
+p {
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+}
+
+/* links */
+a {
+  color: var(--color-links);
+}
