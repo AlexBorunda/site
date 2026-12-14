@@ -16,8 +16,8 @@
 
   /* layout */
   --page-width: 48rem;
-  --page-padding-inline: 5rem;
-  --page-padding-block: 3rem;
+  --page-padding-inline: clamp(1.25rem, 5vw, 5rem);
+  --page-padding-block: clamp(2rem, 4vw, 3rem);
 
   /* spacing */
   --spacing-small: 0.5rem;
@@ -25,11 +25,12 @@
   --spacing-large: 2rem;
 }
 
+/* global */
 * {
   box-sizing: border-box;
 }
 
-/* heading */
+/* headings */
 h1, h2, h3 {
   color: var(--color-text);
   line-height: 1.2;
@@ -77,12 +78,4 @@ p {
 /* links */
 a {
   color: var(--color-link);
-}
-
-/* responsive layout */
-@media screen and (max-width: 600px) {
-  :root {
-    --page-padding-inline: clamp(1.25rem, 5vw, 5rem);
-    --page-padding-block: clamp(2rem, 4vw, 3rem);
-  }
 }
