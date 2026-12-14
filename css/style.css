@@ -8,15 +8,15 @@
 
   /* font */
   --font-family: system-ui, sans-serif;
-  --font-size: 16px;
-  --font-size-small: 14px;
-  --font-size-large: 24px;
-
+  --font-size: 1rem;
+  --font-size-small: 0.875rem;
+  --font-size-large: 1.5rem;
   --line-height: 1.7;
 
   /* layout */
-  --page-width: 720px;
-  --page-padding: 24px;
+  --page-width: 48rem;
+  --page-padding-inline: 5rem;
+  --page-padding-block: 3rem;
 
 }
 
@@ -42,4 +42,29 @@ p {
 /* links */
 a {
   color: var(--color-links);
+}
+
+/* body */
+body {
+  max-width: var(--page-width);
+  margin-inline: auto;
+
+  padding:
+    var(--page-padding-block)
+    var(--page-padding-inline);
+
+  font-family: var(--font-family);
+  font-size: var(--font-size);
+  line-height: var(--line-height);
+
+  color: var(--color-text);
+  background: var(--color-background);
+}
+
+/* responsive layout */
+@media screen and (max-width: 600 px) {
+  :root {
+    --page-padding-inline: 1.25rem;
+    --page-padding-block: 2rem;
+  }
 }
