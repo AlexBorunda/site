@@ -38,7 +38,7 @@
         github
       </a>
 
-      <a class="social-link" href="www.linkedin.com/in/noeaborunda" aria-label="linkedin profile">
+      <a class="social-link" href="https://www.linkedin.com/in/noeaborunda" aria-label="linkedin profile">
         <img src="images/InBug-Black.png" alt="">
         linkedin
       </a>
@@ -48,9 +48,28 @@
     
     <section class="catalog" id="catalog">
       <h2>catalog</h2>
+     
+      <div class="catalog-filters" role="group" aria-label="filter catalog entries">
+        <button type="button" class="catalog-filter is-active" data-filter="all" aria-pressed="true">
+        all
+        </button>
+
+        <button type="button" class="catalog-filter" data-filter="projects" aria-pressed="false">
+        projects
+        </button>
+
+        <button type="button" class="catalog-filter" data-filter="blogs" aria-pressed="false">
+        blogs
+        </button>
+
+        <button type="button" class="catalog-filter" data-filter="notes" aria-pressed="false">
+        notes
+        </button>
+      </div>
+
       <ul class="catalog-list">
       
-        <li class="catalog-entry">
+        <li class="catalog-entry" data-categories="projects blogs">
           <h3>personal website</h3>
           <p>
             my thoughts on building this website, the decisions behind its design, 
@@ -62,7 +81,7 @@
           </ul>
         </li>
       
-        <li class="catalog-entry">
+        <li class="catalog-entry" data-categories="notes blogs">
           <h3>about me</h3>
           <p>
             a little about the person behind the website: 
