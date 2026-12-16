@@ -1,3 +1,4 @@
+const filterGroup = document.querySelector(".catalog-filters");
 const filters = document.querySelectorAll(".catalog-filter");
 const entries = document.querySelectorAll(".catalog-entry");
 
@@ -20,3 +21,5 @@ filters.forEach((filter) => {
     });
   });
 });
+
+filterGroup.hidden = false;

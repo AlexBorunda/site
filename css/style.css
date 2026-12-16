@@ -124,16 +124,10 @@ a:focus-visible {
 
 .catalog-entry {
   padding-block: 1.25rem;
-  border-bottom: 1px solid var(--color-border);
 }
 
-.catalog-entry:first-child {
-  padding-top: 0;
-}
-
-.catalog-entry:last-child {
-  padding-bottom: 0;
-  border-bottom: 0;
+.catalog-entry:not([hidden]) ~ .catalog-entry:not([hidden]) {
+  border-top: 1px solid var(--color-border);
 }
 
 .catalog-entry h3 {
@@ -182,6 +176,10 @@ a:focus-visible {
 .catalog-filter:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
+}
+
+.catalog-filters[hidden] {
+  display: none;
 }
 
 /* catalog tags */
