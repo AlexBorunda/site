@@ -5,6 +5,7 @@
   --color-text: #252525;
   --color-link: #252525;
   --color-muted: #777777;
+  --color-border: #e8e8e8;
 
   /* font */
   --font-family: system-ui, sans-serif;
@@ -103,11 +104,63 @@ a:focus-visible {
   gap: clamp(0.3rem, 0.5vw, 0.45rem);
 
   text-decoration: none;
-  border-bottom: 1px solid var(--color-muted);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .social-link img {
   display: block;
   width: clamp(1.25rem, 1.15rem + 0.3vw, 1.5rem);
   height: auto;
+}
+
+/* catalog */
+.catalog-list {
+  display: grid;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-entry {
+  padding-block: 1.25rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.catalog-entry:first-child {
+  padding-top: 0;
+}
+
+.catalog-entry:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.catalog-entry h3 {
+  margin: 0;
+}
+
+.catalog-entry p {
+  margin-block: 0.35rem 0.65rem;
+  color: var(--color-muted);
+}
+
+/* catalog tags */
+.catalog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.catalog-tags li {
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--color-muted);
+  border-radius: 999px;
+
+  font-size: 0.8rem;
+  line-height: 1.5;
 }
